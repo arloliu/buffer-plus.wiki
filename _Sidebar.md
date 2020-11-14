@@ -1,4 +1,3 @@
-- [Buffer Plus API Reference](#buffer-plus-api-reference)
   - [BufferPlus Class Methods](#bufferplus-class-methods)
     - [BufferPlus.create([size])](#bufferpluscreatesize)
     - [BufferPlus.create(buffer)](#bufferpluscreatebuffer)
